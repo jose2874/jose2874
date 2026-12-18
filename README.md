@@ -21,6 +21,8 @@ I'm a **Full-Stack Developer with 2 years of experience**, currently working at 
     />
     <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=2874&langs_count=4&theme=light_github" alt="Top Langs" />
   </picture>
+
+  
 ## 🧰 Technologies
 ```
 Frontend
@@ -51,7 +53,7 @@ Backend
 
 ## 📫 Contact
 
-Feel free to explore my repositories or connect with me on GitHub.
+Feel free to explore my repositories or connect with me on GitHub / Instagram.
 
 ---
 
