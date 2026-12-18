@@ -53,7 +53,7 @@ Backend
 
 ## 📫 Contact
 
-Feel free to explore my repositories or connect with me on GitHub / Instagram.
+Feel free to explore my repositories or connect with me on GitHub and Instagram.
 
 ---
 
